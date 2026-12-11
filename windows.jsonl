@@ -1,0 +1,1 @@
+{"window_start":"2026-12-11T15:47:10.000Z","window_end":"2026-12-11T15:47:20.000Z","total_packets":8,"total_bytes":1531,"average_packet_size":191.375,"unique_destinations":5,"unique_ports":5,"tcp_packet_ratio":0.375,"udp_packet_ratio":0.5,"icmp_packet_count":1,"connection_count":4,"mean_flow_duration_seconds":0.030250072479248047,"max_flow_duration_seconds":0.1120002269744873}
